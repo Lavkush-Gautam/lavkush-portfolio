@@ -151,7 +151,7 @@ export default function Hero() {
           ref={subRef}
           className="opacity-0 flex flex-col md:flex-row md:items-end gap-8 md:gap-16"
         >
-          <p className="text-[#888] text-base leading-relaxed max-w-xs">
+          <p className="text-white/80 text-base leading-relaxed max-w-xs">
             I craft full-stack experiences at the intersection of engineering
             precision and creative expression.
           </p>
@@ -169,7 +169,7 @@ export default function Hero() {
 
             <a
               href="#contact"
-              className="text-[#555] hover:text-[#b9ff66] transition-colors text-sm uppercase tracking-widest"
+              className="text-white/70 hover:text-[#b9ff66] transition-colors text-sm uppercase tracking-widest"
             >
               Contact
             </a>
@@ -180,7 +180,7 @@ export default function Hero() {
           ref={scrollRef}
           className="opacity-0 absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
         >
-          <span className="text-[#444] text-[10px] uppercase tracking-[0.3em]">
+          <span className="text-[#544] text-[10px] uppercase tracking-[0.3em]">
             scroll
           </span>
           <div className="w-px h-10 bg-linear-to-b from-[#b9ff66] to-transparent animate-pulse" />

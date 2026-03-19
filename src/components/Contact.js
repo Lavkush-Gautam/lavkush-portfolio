@@ -82,7 +82,7 @@ export default function Contact() {
               <br /> great.
             </h2>
 
-            <p className={`${dmMono.className} text-[#555] text-sm leading-relaxed mb-12 max-w-sm`}>
+            <p className={`${dmMono.className} text-white/70 text-sm leading-relaxed mb-12 max-w-sm`}>
               Whether it's a new project, a collaboration, or just a
               conversation — I'm always open to interesting ideas.
             </p>
@@ -96,7 +96,7 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="group flex items-center justify-between border-b border-[#111] py-4 hover:border-[#b9ff66]/30 transition-all duration-300"
                 >
-                  <span className={`${dmMono.className} text-[#444] text-sm group-hover:text-white transition-colors duration-300`}>
+                  <span className={`${dmMono.className} text-white/60 text-sm group-hover:text-white transition-colors duration-300`}>
                     {l.label}
                   </span>
 
@@ -147,7 +147,7 @@ export default function Contact() {
                 ].map((f) => (
                   <div key={f.name}>
 
-                    <label className={`${dmMono.className} block text-[#333] text-[10px] uppercase tracking-[0.25em] mb-2`}>
+                    <label className={`${dmMono.className} block text-white/70 text-[10px] uppercase tracking-[0.25em] mb-2`}>
                       {f.label}
                     </label>
 
@@ -166,7 +166,7 @@ export default function Contact() {
 
                 <div>
 
-                  <label className={`${dmMono.className} block text-[#333] text-[10px] uppercase tracking-[0.25em] mb-2`}>
+                  <label className={`${dmMono.className} block text-white/70 text-[10px] uppercase tracking-[0.25em] mb-2`}>
                     Message
                   </label>
 
@@ -201,7 +201,7 @@ export default function Contact() {
         </div>
 
         {/* FOOTER */}
-        <div className={`${dmMono.className} mt-24 pt-8 border-t border-[#111] flex flex-col md:flex-row justify-between items-center gap-4 text-[#222] text-xs`}>
+        <div className={`${dmMono.className} mt-24 pt-8 border-t border-[#111] flex flex-col md:flex-row justify-between items-center gap-4 text-[#666] text-xs`}>
           <span>© {new Date().getFullYear()} Lavkush Gautam — All rights reserved</span>
           <span>Built with Next.js & Tailwind CSS</span>
         </div>

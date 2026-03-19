@@ -64,7 +64,7 @@ export default function About() {
 
             <div
               ref={textRef}
-              className={`${dmMono.className} space-y-4 text-[#777] text-sm leading-relaxed`}
+              className={`${dmMono.className} space-y-4 text-white/70 text-sm leading-relaxed`}
             >
               <p>
                 I'm Lavkush Gautam — a full-stack developer who obsesses over
@@ -103,13 +103,13 @@ export default function About() {
               <div className="absolute top-3 right-3 w-2 h-2 bg-[#b9ff66] rounded-full" />
 
               <div
-                className={`${playfair.className} text-6xl font-bold text-[#1a1a1a] leading-none select-none`}
+                className={`${playfair.className} text-6xl font-bold text-white/50 leading-none select-none`}
               >
                 LG
               </div>
 
               <p
-                className={`${dmMono.className} mt-4 text-[#444] text-xs uppercase tracking-widest`}
+                className={`${dmMono.className} mt-4 text-white/70 text-xs uppercase tracking-widest`}
               >
                 Lavkush Gautam — Full Stack Developer
               </p>
@@ -128,7 +128,7 @@ export default function About() {
                   className="bg-[#0e0e0e] p-6 group hover:bg-[#131313] transition-colors"
                 >
                   <div
-                    className={`${dmMono.className} text-[#444] text-[10px] uppercase tracking-[0.2em] mb-2`}
+                    className={`${dmMono.className} text-white/70 text-[10px] uppercase tracking-[0.2em] mb-2`}
                   >
                     {f.label}
                   </div>

@@ -160,7 +160,7 @@ export default function Skills() {
               </div>
             ))}
 
-            <div className={`${dmMono.className} mt-10 flex items-center gap-3 text-[#333] text-xs`}>
+            <div className={`${dmMono.className} mt-10 flex items-center gap-3 text-white/60 text-xs`}>
               <span className="text-[#b9ff66]">//</span>
               <span>always learning, always building</span>
             </div>

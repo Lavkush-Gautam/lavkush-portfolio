@@ -88,7 +88,7 @@ export default function Projects() {
               </em>
             </h2>
 
-            <p className={`${dmMono.className} mt-6 text-[#555] text-sm leading-relaxed`}>
+            <p className={`${dmMono.className} mt-6 text-white/70 text-sm leading-relaxed`}>
               A curated set of projects spanning frontend, backend, and full-system builds.
             </p>
           </div>
@@ -116,12 +116,12 @@ export default function Projects() {
                       {p.title}
                     </h3>
 
-                    <span className={`${dmMono.className} text-[#444] text-xs uppercase tracking-widest`}>
+                    <span className={`${dmMono.className} text-white/80 text-xs uppercase tracking-widest`}>
                       {p.subtitle}
                     </span>
                   </div>
 
-                  <p className={`${dmMono.className} mt-2 text-[#555] text-sm leading-relaxed max-w-lg`}>
+                  <p className={`${dmMono.className} mt-2 text-white/70 text-sm leading-relaxed max-w-lg`}>
                     {p.desc}
                   </p>
 
@@ -129,7 +129,7 @@ export default function Projects() {
                     {p.tags.map((t, j) => (
                       <span
                         key={j}
-                        className={`${dmMono.className} px-2 py-1 border border-[#1e1e1e] text-[#444] text-[10px] uppercase tracking-wider group-hover:border-[#b9ff66]/20 transition-colors duration-300`}
+                        className={`${dmMono.className} px-2 py-1 border border-[#1e1e1e] text-white/80 text-[10px] uppercase tracking-wider group-hover:border-[#b9ff66]/20 transition-colors duration-300`}
                       >
                         {t}
                       </span>
@@ -138,7 +138,7 @@ export default function Projects() {
 
                 </div>
 
-                <div className="shrink-0 w-10 h-10 border border-[#1e1e1e] flex items-center justify-center text-[#333] group-hover:border-[#b9ff66] group-hover:text-[#b9ff66] group-hover:translate-x-1 transition-all duration-300">
+                <div className="shrink-0 w-10 h-10 border border-[#1e1e1e] flex items-center justify-center text-[#797878] group-hover:border-[#b9ff66] group-hover:text-[#b9ff66] group-hover:translate-x-1 transition-all duration-300">
                   →
                 </div>
 
@@ -151,10 +151,10 @@ export default function Projects() {
         {/* GitHub Link */}
         <div className="mt-20 flex justify-end">
           <a
-            href="https://github.com"
+            href="https://github.com/Lavkush-Gautam?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
-            className={`${dmMono.className} group flex items-center gap-3 text-[#444] hover:text-[#b9ff66] transition-colors duration-300 text-xs`}
+            className={`${dmMono.className} group flex items-center gap-3 text-white/60 hover:text-[#b9ff66] transition-colors duration-300 text-xs`}
           >
             <span className="uppercase tracking-widest">
               All projects on GitHub
